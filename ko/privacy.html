@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TabRoster 개인정보처리방침</title>
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="https://linusix.github.io/tabroster-site/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://linusix.github.io/tabroster-site/ko/privacy.html">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="./"><img src="../icon.png" alt="">TabRoster</a>
+  <nav><a href="./">사용법</a><a href="privacy.html" aria-current="page">개인정보처리방침</a><a class="lang" href="../privacy.html" lang="en">English</a></nav>
+</div></header>
+<main class="narrow">
+  <h1>TabRoster 개인정보처리방침</h1>
+  <p class="meta">시행일: 2026년 12월 4일</p>
+
+  <h2>요약</h2>
+  <p>TabRoster는 사용자가 설치한 모든 컴퓨터의 열린 탭을 한 목록으로 보여 주고, 탭을 보관(탭은 닫고 목록에만 유지)할 수 있게 합니다. 이를 위해 열린 탭과 보관한 탭의 URL과 제목을 읽어 <strong>사용자 본인의 Chrome 동기화 저장소</strong>(<code>chrome.storage.sync</code>)에 저장하며, Chrome이 이를 <strong>사용자의 Google 계정</strong>을 통해 동기화합니다. TabRoster 개발자는 서버를 운영하지 않으며 사용자 데이터를 <strong>받거나 수집·판매·공유하지 않습니다</strong>.</p>
+
+  <h2>처리하는 데이터</h2>
+  <table>
+    <tr><th>데이터</th><th>목적</th><th>저장 위치</th></tr>
+    <tr><td>열린 탭의 URL과 제목 (시크릿 탭, 새 탭 페이지, 2,000자를 넘는 URL은 제외)</td><td>이 컴퓨터의 열린 탭을 다른 컴퓨터에 표시</td><td>사용자 Google 계정의 Chrome 동기화 저장소</td></tr>
+    <tr><td>열린 탭이 속한 탭 그룹의 이름, 색, 접힘 상태</td><td>다른 컴퓨터에서도 같은 그룹으로 묶어 표시</td><td>Chrome 동기화 저장소</td></tr>
+    <tr><td>탭 ID (Chrome이 부여한 번호)</td><td>다른 컴퓨터에서 지운 탭을 찾아 닫기</td><td>Chrome 동기화 저장소</td></tr>
+    <tr><td>사용자가 입력한 기기 이름(기본값 예: <code>Mac-1a2b</code>)과 임의의 기기 ID</td><td>탭을 컴퓨터별로 묶어 표시</td><td>Chrome 동기화 저장소 / 확장 로컬 저장소</td></tr>
+    <tr><td>보관한 탭(탭은 닫고 목록에만 유지)의 URL과 제목, 그리고 원래 있던 창·위치·탭 그룹</td><td>모든 컴퓨터 목록에 보관 탭을 표시하고, 복원할 때 원래 자리에 다시 열기</td><td>URL·제목: Chrome 동기화 저장소와 확장 로컬 저장소 / 창·위치·그룹: 확장 로컬 저장소에만</td></tr>
+    <tr><td>다른 컴퓨터로 보낸 "탭 닫기"·"보관"·"복원"·"그룹 접기/펼치기" 요청</td><td>상대 컴퓨터에서 그 동작 실행, 상대 컴퓨터가 처리했다고 알리면 삭제되며 최대 30일 뒤 자동 삭제</td><td>Chrome 동기화 저장소</td></tr>
+    <tr><td>공유를 끈 동안: 임의의 기기 ID와 마지막 확인 시각(하루 한 번까지 갱신)만 담은 표시 (이름·탭 없음)</td><td>이 컴퓨터가 아직 TabRoster를 쓴다는 것을 다른 컴퓨터에 알려, 이 컴퓨터의 보관 북마크 폴더를 지울 대상으로 보이지 않게 함</td><td>Chrome 동기화 저장소. 공유를 다시 켜거나, TabRoster를 삭제하거나, 다른 컴퓨터에서 그 기기를 "잊기"하면 삭제</td></tr>
+    <tr><td>이 컴퓨터가 처리한 요청의 ID</td><td>보낸 컴퓨터가 그 요청을 지워도 되는지 알리기</td><td>Chrome 동기화 저장소 / 확장 로컬 저장소</td></tr>
+    <tr><td>미리보기 탭(보관 탭을 복원하지 않고 내용만 확인하는 탭 하나)의 탭 ID와 마지막 주소</td><td>그 탭을 재사용하고 목록에서 빼며, Chrome 재시작 때 남아 있으면 닫기</td><td>확장 로컬 저장소에만, 미리보기 탭이 닫히면 삭제</td></tr>
+    <tr><td>별표(★) 탭(= 고정 탭)의 탭 ID, 마지막 주소, 창·위치</td><td>별표 탭이 닫히면 같은 자리에 다시 열기, 탭 ID는 다른 컴퓨터에서 그 탭의 닫기·보관 버튼을 숨기도록 공유</td><td>주소·창·위치: 확장 로컬 저장소에만 / 탭 ID: Chrome 동기화 저장소. 별표(고정)를 해제하면 삭제</td></tr>
+    <tr><td>보관한 탭의 URL과 제목 ("기타 북마크 › TabRoster 보관 › (기기 이름) (ID)" 폴더의 북마크로)</td><td>TabRoster를 지웠다가 다시 설치해도 보관 탭 유지, 그 폴더에서 직접 고치면 보관 목록에 반영. TabRoster는 'TabRoster 보관' 아래만 읽고 고침: 이 컴퓨터 폴더를 고치고, 가져올 폴더를 고를 수 있게 그 아래 다른 기기 폴더도 읽음. 다른 기기의 예전 폴더는 사용자가 골라 지우기를 확인했을 때만 지우며, TabRoster를 쓰고 있는 기기의 폴더는 지울 수 없음. 보관이 없으면 폴더를 지우며, 설정에서 끌 수 있음(끄면 폴더 삭제)</td><td>사용자의 Chrome 북마크 (북마크 동기화를 켜 두었으면 Chrome이 동기화)</td></tr>
+  </table>
+
+  <h2>처리하지 않는 데이터</h2>
+  <p>TabRoster는 페이지 내용, 입력 양식, 비밀번호, 쿠키, 현재 열린 탭과 사용자가 보관한 탭 외의 방문 기록을 읽지 않습니다. 분석·광고·추적 코드가 없으며 원격 코드를 불러오지 않습니다.</p>
+
+  <h2>제공 및 공유</h2>
+  <p>데이터는 Chrome 기본 동기화 기능을 통해 같은 Google 계정으로 로그인한 브라우저 사이에서만 전송되며, 개발자나 제3자에게 전달되지 않습니다. Chrome 동기화 데이터에 대한 Google의 처리는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>을 따릅니다.</p>
+
+  <h2>이용 목적의 제한</h2>
+  <p>데이터는 위에 설명한 TabRoster 기능을 제공하는 데에만 사용합니다. Chrome API로 얻은 정보의 이용은 제한적 사용(Limited Use) 요건을 포함한 Chrome 웹 스토어 사용자 데이터 정책을 준수합니다.</p>
+
+  <h2>보관 및 삭제</h2>
+  <p>컴퓨터에서 "이 기기의 탭을 다른 컴퓨터와 공유"를 끄면 그 컴퓨터의 탭 목록과 이름이 Chrome 동기화 저장소에서 즉시 삭제되고(위의 기기 ID 표시만 남음), 다시 켤 때까지 공유하지 않습니다. 각 컴퓨터의 탭 목록은 탭이 바뀔 때마다 덮어씁니다. 보관한 탭은 복원하거나 목록에서 삭제하면 지워집니다. 다른 컴퓨터 항목은 TabRoster의 "기기 삭제"로 지울 수 있습니다. TabRoster를 삭제하면 로컬 데이터가 지워지며, 북마크의 "TabRoster 보관" 폴더는 Chrome 북마크 관리자에서 직접 지울 때까지 남습니다. 동기화된 데이터는 각 컴퓨터를 "기기 삭제"로 지우거나 Google 계정에서 Chrome 동기화 데이터를 초기화하여 삭제할 수 있습니다.</p>
+
+  <h2>문의</h2>
+  <p>문의: <a href="mailto:hello.iodoro@gmail.com">hello.iodoro@gmail.com</a></p>
+</main>
+<footer><div class="in"><span>TabRoster</span><a href="mailto:hello.iodoro@gmail.com">hello.iodoro@gmail.com</a></div></footer>
+</body>
+</html>
