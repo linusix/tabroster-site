@@ -39,3 +39,6 @@ th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 8px 6p
   table { font-size: 14px; }
 }
 main.narrow h2 { margin-top: 32px; }
+.store-btn { display: inline-block; margin-top: 4px; padding: 9px 18px; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; }
+.store-btn:hover { filter: brightness(1.08); }
+@media (prefers-color-scheme: dark) { .store-btn { color: #17191c; } } /* 어두운 모드 강조색이 밝은 파랑이라 글자는 어둡게 */
