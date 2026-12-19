@@ -62,7 +62,7 @@
       <h2>다른 컴퓨터의 탭 다루기</h2>
       <p>다른 컴퓨터의 탭에 마우스를 올리면 버튼이 나타납니다.</p>
       <ol class="marks">
-        <li data-n="1">제목을 누르면 그 페이지를 이 컴퓨터에서 엽니다.</li>
+        <li data-n="1">제목을 누르면 이 컴퓨터의 임시 탭 하나에서 <strong>미리보기</strong>로 엽니다(다른 탭으로 옮기면 닫힘, 그 탭에서 링크를 누르면 일반 탭이 됨). 계속 쓸 탭으로 열려면 오른쪽 클릭 → <strong>이 컴퓨터에서 열기</strong>.</li>
         <li data-n="2"><strong>보관</strong> — 그 컴퓨터의 탭은 닫고 목록에는 남겨 둡니다.</li>
         <li data-n="3"><strong>✕</strong> — 그 컴퓨터의 탭을 닫습니다.</li>
       </ol>
@@ -90,8 +90,8 @@
       <span class="no">6단계</span>
       <h2>여러 개 한꺼번에</h2>
       <ol class="marks">
-        <li data-n="1"><strong>편집</strong>을 누르면 체크 상자가 나옵니다. 끝나면 <strong>닫기</strong>.</li>
-        <li data-n="2"><strong>모두 선택</strong>은 그 컴퓨터의 탭을 모두 고릅니다.</li>
+        <li data-n="1">검색창 오른쪽 <strong>편집</strong> 아이콘을 누르면 체크 상자가 나옵니다. 끝나면 같은 자리의 <strong>✕</strong>나 <strong>닫기</strong>.</li>
+        <li data-n="2"><strong>모두 선택</strong>은 그 컴퓨터의 탭을 모두 고릅니다. 탭을 누른 채 위아래로 끌면 지나간 탭을 한꺼번에 고릅니다(고른 탭에서 시작하면 해제).</li>
         <li data-n="3">고른 탭을 보관·복원·삭제하거나 닫습니다. 여러 컴퓨터의 탭을 섞어 골라도 됩니다.</li>
       </ol>
     </div>
@@ -130,6 +130,7 @@
       <h2>알아 두면 좋은 점</h2>
       <ul class="tips">
         <li><strong>동기화 속도는 Chrome이 정합니다.</strong> 보통 몇 초면 반영됩니다. 한꺼번에 많이 바꾸면 Chrome이 몇 분(드물게 몇 시간) 동기화를 늦출 수 있고, 그 뒤 모두 따라잡습니다.</li>
+        <li id="sync-stuck"><strong>동기화가 자주 늦거나 멈추면</strong> 제목이 계속 바뀌는 탭(시세·타이머·알림 숫자가 바뀌는 페이지 등)이 열려 있는지 보세요. 이런 탭은 Chrome 자체의 ‘열린 탭’ 동기화를 계속 일으켜, Google이 한동안 동기화를 막을 수 있습니다(그동안 TabRoster 목록도 갱신되지 않고 다른 컴퓨터에 <strong>반응 없음</strong>이 보임). 그 탭을 닫아 두거나, Chrome의 ‘다른 기기의 탭’ 보기를 쓰지 않는다면 Chrome 설정 › 동기화 관리에서 <strong>열린 탭</strong>을 꺼도 됩니다. TabRoster는 이 항목을 쓰지 않습니다.</li>
         <li><strong>비활성</strong>으로 흐리게 보이는 컴퓨터는 하루 넘게 갱신이 없었습니다. 그 컴퓨터의 Chrome이 꺼져 있을 수 있습니다.</li>
         <li>더 이상 쓰지 않는 컴퓨터는 이름에 마우스를 올리고 <strong>기기 삭제</strong>를 누르세요.</li>
         <li>탭 정보는 내 Chrome 동기화로만 오갑니다. TabRoster 서버는 없습니다. <a href="privacy.html">개인정보처리방침</a>을 참고하세요.</li>
