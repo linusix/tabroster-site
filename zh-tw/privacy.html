@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TabRoster 隱私權政策</title>
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="https://linusix.github.io/tabroster-site/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://linusix.github.io/tabroster-site/ko/privacy.html">
+<link rel="alternate" hreflang="ja" href="https://linusix.github.io/tabroster-site/ja/privacy.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://linusix.github.io/tabroster-site/zh-tw/privacy.html">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="./"><img src="../icon.png" alt="">TabRoster</a>
+  <nav><a href="./">使用說明</a><a href="privacy.html" aria-current="page">隱私權政策</a><a class="lang" href="../privacy.html" lang="en">English</a><a class="lang" href="../ko/privacy.html" lang="ko">한국어</a><a class="lang" href="../ja/privacy.html" lang="ja">日本語</a></nav>
+</div></header>
+<main class="narrow">
+  <h1>TabRoster 隱私權政策</h1>
+  <p class="meta">生效日期：2026 年 12 月 21 日</p>
+
+  <h2>摘要</h2>
+  <p>TabRoster 會將使用者安裝的所有電腦上開啟的分頁顯示在一個清單中，並讓使用者封存分頁 (關閉分頁但保留在清單中)。為此，它會讀取開啟中與已封存分頁的網址和標題，儲存在<strong>使用者自己的 Chrome 同步儲存空間</strong> (<code>chrome.storage.sync</code>)，再由 Chrome 透過<strong>使用者的 Google 帳戶</strong>同步。TabRoster 開發者不經營伺服器，<strong>不會接收、收集、出售或分享</strong>使用者的資料。</p>
+
+  <h2>處理的資料</h2>
+  <table>
+    <tr><th>資料</th><th>目的</th><th>儲存位置</th></tr>
+    <tr><td>開啟中分頁的網址和標題 (不含無痕分頁、新分頁頁面、超過 2,000 個字元的網址，以及對其他電腦隱藏的分頁)</td><td>在其他電腦上顯示這部電腦開啟的分頁</td><td>使用者 Google 帳戶的 Chrome 同步儲存空間</td></tr>
+    <tr><td>開啟中分頁所屬分頁群組的名稱、顏色和收合狀態</td><td>在其他電腦上也以相同群組顯示</td><td>Chrome 同步儲存空間</td></tr>
+    <tr><td>分頁 ID (Chrome 指派的編號)</td><td>找到在其他電腦上刪除的分頁並將其關閉</td><td>Chrome 同步儲存空間</td></tr>
+    <tr><td>使用者輸入的裝置名稱 (預設值例如 <code>Mac-1a2b</code>) 和隨機裝置 ID</td><td>依電腦分組顯示分頁</td><td>Chrome 同步儲存空間 / 擴充功能本機儲存空間</td></tr>
+    <tr><td>已封存分頁 (關閉分頁但保留在清單中) 的網址和標題</td><td>在所有電腦的清單中顯示已封存的分頁</td><td>Chrome 同步儲存空間和擴充功能本機儲存空間</td></tr>
+    <tr><td>傳送到其他電腦的「關閉分頁」、「封存」、「還原」、「收合/展開群組」要求</td><td>在對方電腦上執行該動作。對方電腦回報已處理後即刪除，最長 30 天後自動刪除</td><td>Chrome 同步儲存空間</td></tr>
+    <tr><td>關閉分享期間：只包含隨機裝置 ID 和最後確認時間 (每天最多更新一次) 的標記 (不含名稱和分頁)</td><td>讓其他電腦知道這部電腦仍在使用 TabRoster，避免這部電腦的封存書籤資料夾被當成可刪除的對象</td><td>Chrome 同步儲存空間。重新開啟分享、刪除 TabRoster，或在其他電腦上「忘記」該裝置時刪除</td></tr>
+    <tr><td>這部電腦已處理的要求 ID</td><td>通知傳送方電腦可以刪除該要求</td><td>Chrome 同步儲存空間 / 擴充功能本機儲存空間</td></tr>
+    <tr><td>預覽分頁 (不還原已封存的分頁、只查看內容的分頁，每個視窗一個) 的分頁 ID 和最後網址</td><td>重複使用該分頁，只在這部電腦的清單中顯示 (不分享給其他電腦)，Chrome 重新啟動時，或以「還原分頁」重新開啟該視窗時，若仍存在就將其關閉。為了在你於其中按下連結或輸入網址時將它變成一般分頁，只確認該分頁的瀏覽</td><td>僅擴充功能本機儲存空間。預覽分頁關閉或變成一般分頁時刪除 (若隨視窗一起關閉，為了在該視窗還原時將其關閉，網址會保留 1 小時，或保留到下次啟動 Chrome)</td></tr>
+    <tr><td>已靜音分頁的分頁 ID</td><td>TabRoster 更新或重新載入時 Chrome 會取消靜音，因此將該分頁重新設為靜音</td><td>僅擴充功能本機儲存空間。分頁設為靜音或取消靜音時更新，Chrome 啟動時重設</td></tr>
+    <tr><td>對其他電腦隱藏的分頁的分頁 ID 和最後網址</td><td>不與其他電腦分享該分頁 (即使重新啟動 Chrome 後分頁被還原也持續隱藏)</td><td>僅擴充功能本機儲存空間。重新顯示或關閉分頁時刪除</td></tr>
+    <tr><td>加上星號 (★) 的分頁 (= 釘選分頁) 的分頁 ID、最後網址、視窗和位置</td><td>加上星號的分頁被關閉時，在相同位置重新開啟。分頁 ID 會分享出去，讓其他電腦隱藏該分頁的關閉和封存按鈕</td><td>網址、視窗、位置：僅擴充功能本機儲存空間 / 分頁 ID：Chrome 同步儲存空間。移除星號 (取消釘選) 或關閉該視窗時刪除</td></tr>
+    <tr><td>已封存分頁的網址和標題 (以「其他書籤 › TabRoster 封存 › (裝置名稱) (ID)」資料夾中的書籤形式)</td><td>即使刪除並重新安裝 TabRoster 也能保留已封存的分頁，直接在該資料夾中編輯也會反映到封存清單。TabRoster 只讀寫「TabRoster 封存」底下的內容：更新這部電腦的資料夾，並讀取其下其他裝置的資料夾以便選擇要匯入的資料夾。其他裝置的舊資料夾只在使用者選擇並確認刪除時才會刪除，正在使用 TabRoster 的裝置的資料夾無法刪除。沒有封存時會刪除資料夾，可在設定中關閉 (關閉時刪除資料夾)</td><td>使用者的 Chrome 書籤 (若開啟書籤同步，則由 Chrome 同步)</td></tr>
+  </table>
+
+  <h2>不處理的資料</h2>
+  <p>TabRoster 不會讀取網頁內容、表單輸入、密碼、Cookie，也不會讀取目前開啟的分頁和使用者封存的分頁以外的瀏覽紀錄。沒有分析、廣告或追蹤程式碼，也不會載入遠端程式碼。</p>
+
+  <h2>提供與分享</h2>
+  <p>資料只會透過 Chrome 內建的同步功能，在以同一個 Google 帳戶登入的瀏覽器之間傳送，不會提供給開發者或第三方。Google 對 Chrome 同步資料的處理方式依 <a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a>辦理。</p>
+
+  <h2>使用目的限制</h2>
+  <p>資料只用於提供上述 TabRoster 功能。透過 Chrome API 取得的資訊，其使用遵守 Chrome 線上應用程式商店使用者資料政策，包括「有限使用」(Limited Use) 規定。</p>
+
+  <h2>保存與刪除</h2>
+  <p>在電腦上關閉「與我的其他電腦分享這部裝置的分頁」後，該電腦的分頁清單和名稱會立即從 Chrome 同步儲存空間刪除 (只留下上述的裝置 ID 標記)，在重新開啟前不會分享。每部電腦的分頁清單會在分頁變更時覆寫。已封存的分頁在還原或從清單移除時刪除。其他電腦的項目可以用 TabRoster 的「移除裝置」刪除。刪除 TabRoster 會清除本機資料，書籤中的「TabRoster 封存」資料夾則會保留，直到你在 Chrome 書籤管理員中自行刪除。已同步的資料可以透過「移除裝置」逐一刪除各電腦，或在 Google 帳戶中重設 Chrome 同步資料來刪除。</p>
+
+  <h2>聯絡方式</h2>
+  <p>聯絡：<a href="mailto:hello.iodoro@gmail.com">hello.iodoro@gmail.com</a></p>
+</main>
+<footer><div class="in"><span>TabRoster</span><a href="mailto:hello.iodoro@gmail.com">hello.iodoro@gmail.com</a></div></footer>
+</body>
+</html>

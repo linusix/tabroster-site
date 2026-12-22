@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TabRoster プライバシーポリシー</title>
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="https://linusix.github.io/tabroster-site/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://linusix.github.io/tabroster-site/ko/privacy.html">
+<link rel="alternate" hreflang="ja" href="https://linusix.github.io/tabroster-site/ja/privacy.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://linusix.github.io/tabroster-site/zh-tw/privacy.html">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="./"><img src="../icon.png" alt="">TabRoster</a>
+  <nav><a href="./">使い方</a><a href="privacy.html" aria-current="page">プライバシーポリシー</a><a class="lang" href="../privacy.html" lang="en">English</a><a class="lang" href="../ko/privacy.html" lang="ko">한국어</a><a class="lang" href="../zh-tw/privacy.html" lang="zh-Hant">繁體中文</a></nav>
+</div></header>
+<main class="narrow">
+  <h1>TabRoster プライバシーポリシー</h1>
+  <p class="meta">施行日: 2026年12月21日</p>
+
+  <h2>概要</h2>
+  <p>TabRoster は、ユーザーがインストールしたすべてのパソコンで開いているタブを 1 つのリストに表示し、タブを保管 (タブを閉じてリストにだけ残す) できるようにします。そのために、開いているタブと保管したタブの URL とタイトルを読み取って<strong>ユーザー自身の Chrome 同期ストレージ</strong> (<code>chrome.storage.sync</code>) に保存し、Chrome がそれを<strong>ユーザーの Google アカウント</strong>を通じて同期します。TabRoster の開発者はサーバーを運営しておらず、ユーザーのデータを<strong>受け取ったり、収集・販売・共有したりしません</strong>。</p>
+
+  <h2>扱うデータ</h2>
+  <table>
+    <tr><th>データ</th><th>目的</th><th>保存場所</th></tr>
+    <tr><td>開いているタブの URL とタイトル (シークレットタブ、新しいタブページ、2,000 文字を超える URL、他のパソコンから隠したタブを除く)</td><td>このパソコンで開いているタブを他のパソコンに表示</td><td>ユーザーの Google アカウントの Chrome 同期ストレージ</td></tr>
+    <tr><td>開いているタブが属するタブグループの名前、色、折りたたみ状態</td><td>他のパソコンでも同じグループにまとめて表示</td><td>Chrome 同期ストレージ</td></tr>
+    <tr><td>タブ ID (Chrome が付ける番号)</td><td>他のパソコンで削除したタブを見つけて閉じる</td><td>Chrome 同期ストレージ</td></tr>
+    <tr><td>ユーザーが入力したデバイス名 (既定値の例: <code>Mac-1a2b</code>) とランダムなデバイス ID</td><td>タブをパソコンごとにまとめて表示</td><td>Chrome 同期ストレージ / 拡張機能のローカルストレージ</td></tr>
+    <tr><td>保管したタブ (タブを閉じてリストにだけ残す) の URL とタイトル</td><td>すべてのパソコンのリストに保管したタブを表示</td><td>Chrome 同期ストレージと拡張機能のローカルストレージ</td></tr>
+    <tr><td>他のパソコンに送った「タブを閉じる」「保管」「復元」「グループの折りたたみ/展開」の依頼</td><td>相手のパソコンでその操作を実行。相手のパソコンが処理済みと知らせると削除され、最長 30 日後に自動削除</td><td>Chrome 同期ストレージ</td></tr>
+    <tr><td>共有をオフにしている間: ランダムなデバイス ID と最終確認時刻 (1 日 1 回まで更新) だけを含む印 (名前・タブなし)</td><td>このパソコンがまだ TabRoster を使っていることを他のパソコンに知らせ、このパソコンの保管ブックマークフォルダが削除対象に見えないようにする</td><td>Chrome 同期ストレージ。共有をオンに戻す、TabRoster を削除する、または他のパソコンでそのデバイスを「忘れる」と削除</td></tr>
+    <tr><td>このパソコンが処理した依頼の ID</td><td>送ったパソコンにその依頼を削除してよいことを知らせる</td><td>Chrome 同期ストレージ / 拡張機能のローカルストレージ</td></tr>
+    <tr><td>プレビュータブ (保管したタブを復元せずに中身だけ確認するタブ、ウィンドウごとに 1 つ) のタブ ID と最後のアドレス</td><td>そのタブを再利用し、このパソコンのリストにだけ表示し (他のパソコンには共有しない)、Chrome の再起動時や「タブを復元」でそのウィンドウが開き直されたときに残っていれば閉じる。そのタブでリンクを押したりアドレスを入力したりすると通常のタブに変えるため、そのタブの移動だけを確認</td><td>拡張機能のローカルストレージのみ。プレビュータブが閉じるか通常のタブになると削除 (ウィンドウごと閉じた場合は、そのウィンドウが復元されたときに閉じるため、アドレスを 1 時間、または次に Chrome が起動するまで保持)</td></tr>
+    <tr><td>ミュートしたタブのタブ ID</td><td>TabRoster の更新や再読み込み時に Chrome がミュートを解除するため、そのタブを再びミュート</td><td>拡張機能のローカルストレージのみ。タブをミュート/解除したときに更新し、Chrome 起動時にリセット</td></tr>
+    <tr><td>他のパソコンから隠したタブのタブ ID と最後のアドレス</td><td>そのタブを他のパソコンと共有しない (Chrome を再起動してタブが復元されても隠したまま)</td><td>拡張機能のローカルストレージのみ。再表示するかタブを閉じると削除</td></tr>
+    <tr><td>スター (★) 付きタブ (= 固定タブ) のタブ ID、最後のアドレス、ウィンドウ・位置</td><td>スター付きタブが閉じたら同じ場所に開き直す。タブ ID は、他のパソコンでそのタブの閉じる・保管ボタンを隠すために共有</td><td>アドレス・ウィンドウ・位置: 拡張機能のローカルストレージのみ / タブ ID: Chrome 同期ストレージ。スター (固定) を外すか、そのウィンドウを閉じると削除</td></tr>
+    <tr><td>保管したタブの URL とタイトル (「その他のブックマーク › TabRoster 保管 › (デバイス名) (ID)」フォルダのブックマークとして)</td><td>TabRoster を削除して再インストールしても保管したタブを維持し、そのフォルダで直接編集すると保管リストに反映。TabRoster は「TabRoster 保管」の下だけを読み書きします: このパソコンのフォルダを更新し、取り込むフォルダを選べるようにその下の他のデバイスのフォルダも読みます。他のデバイスの古いフォルダは、ユーザーが選んで削除を確認したときだけ削除し、TabRoster を使っているデバイスのフォルダは削除できません。保管がなければフォルダを削除し、設定でオフにできます (オフにするとフォルダを削除)</td><td>ユーザーの Chrome ブックマーク (ブックマーク同期がオンなら Chrome が同期)</td></tr>
+  </table>
+
+  <h2>扱わないデータ</h2>
+  <p>TabRoster は、ページの内容、入力フォーム、パスワード、Cookie、現在開いているタブとユーザーが保管したタブ以外の閲覧履歴を読み取りません。分析・広告・トラッキングのコードはなく、リモートコードも読み込みません。</p>
+
+  <h2>提供と共有</h2>
+  <p>データは Chrome の標準の同期機能を通じて、同じ Google アカウントでログインしたブラウザの間でのみ送られ、開発者や第三者には渡りません。Chrome 同期データの Google による取り扱いは <a href="https://policies.google.com/privacy?hl=ja">Google プライバシーポリシー</a>に従います。</p>
+
+  <h2>利用目的の制限</h2>
+  <p>データは上で説明した TabRoster の機能を提供するためだけに使います。Chrome API で得た情報の利用は、限定的使用 (Limited Use) の要件を含む Chrome ウェブストアのユーザーデータに関するポリシーに準拠します。</p>
+
+  <h2>保存と削除</h2>
+  <p>パソコンで「このデバイスのタブを自分の他のパソコンと共有」をオフにすると、そのパソコンのタブリストと名前が Chrome 同期ストレージからすぐに削除され (上記のデバイス ID の印だけが残ります)、オンに戻すまで共有しません。各パソコンのタブリストはタブが変わるたびに上書きされます。保管したタブは、復元するかリストから削除すると消えます。他のパソコンの項目は TabRoster の「デバイスを削除」で消せます。TabRoster を削除するとローカルのデータは消え、ブックマークの「TabRoster 保管」フォルダは Chrome のブックマーク マネージャで直接削除するまで残ります。同期されたデータは、各パソコンを「デバイスを削除」で消すか、Google アカウントで Chrome 同期データをリセットすると削除できます。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>お問い合わせ: <a href="mailto:hello.iodoro@gmail.com">hello.iodoro@gmail.com</a></p>
+</main>
+<footer><div class="in"><span>TabRoster</span><a href="mailto:hello.iodoro@gmail.com">hello.iodoro@gmail.com</a></div></footer>
+</body>
+</html>
